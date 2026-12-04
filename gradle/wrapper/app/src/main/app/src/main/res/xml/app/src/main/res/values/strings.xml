@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Anime AI</string>
+    <string name="accessibility_service_desc">Allows your assistant to read screen elements, tap buttons, type text, and control your device on your command.</string>
+</resources>
