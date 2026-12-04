@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B132B"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/statusTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:letterSpacing="0.14"
+        android:text="A.I. ASSISTANT • ONLINE"
+        android:textColor="#00E5FF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/animeBadge"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:background="#1C2541"
+        android:gravity="center"
+        android:text="(｡♥‿♥｡)\nAI CORE"
+        android:textColor="#FF80AB"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/jarvisOutput"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:padding="14dp"
+        android:text="Hi Sanjay! Tap below and tell me what you need."
+        android:textColor="#E0F7FA"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnAccessibility"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="#1C2541"
+        android:text="1. Grant Phone Control (Accessibility)"
+        android:textColor="#00E5FF" />
+
+    <Button
+        android:id="@+id/btnSpeak"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#00E5FF"
+        android:text="TALK TO ASSISTANT"
+        android:textColor="#0B132B"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+</LinearLayout>
